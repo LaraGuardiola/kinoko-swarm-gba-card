@@ -1,0 +1,41 @@
+{
+  "lockfileVersion": 1,
+  "packages": {
+    "@dimforge/rapier3d-compat": {
+      "tarball": "https://registry.npmjs.org/@dimforge/rapier3d-compat/-/rapier3d-compat-0.21.0.tgz",
+      "version": "0.21.0"
+    },
+    "@tweenjs/tween.js": {
+      "tarball": "https://registry.npmjs.org/@tweenjs/tween.js/-/tween.js-23.1.3.tgz",
+      "version": "23.1.3"
+    },
+    "@types/stats.js": {
+      "tarball": "https://registry.npmjs.org/@types/stats.js/-/stats.js-0.17.4.tgz",
+      "version": "0.17.4"
+    },
+    "@types/three": {
+      "tarball": "https://registry.npmjs.org/@types/three/-/three-0.188.0.tgz",
+      "version": "0.188.0"
+    },
+    "@types/webxr": {
+      "tarball": "https://registry.npmjs.org/@types/webxr/-/webxr-0.5.24.tgz",
+      "version": "0.5.24"
+    },
+    "fflate": {
+      "tarball": "https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz",
+      "version": "0.8.4"
+    },
+    "meshoptimizer": {
+      "tarball": "https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.3.0.tgz",
+      "version": "1.3.0"
+    },
+    "three": {
+      "tarball": "https://registry.npmjs.org/three/-/three-0.188.0.tgz",
+      "version": "0.188.0"
+    },
+    "typescript": {
+      "tarball": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "version": "5.9.3"
+    }
+  }
+}

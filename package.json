@@ -1,0 +1,21 @@
+{
+  "name": "kinoko-swarm-gba-card",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Game Boy Advance + cartucho Baku — animación por scroll en three.js sobre Kino (TS puro)",
+  "scripts": {
+    "start": "kino run server.ts",
+    "dev": "kino run --watch server.ts",
+    "build": "kino build src/main.ts --minify -o public/app.js",
+    "check": "tsc --noEmit",
+    "shot": "bash tools/shots.sh"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^5.9.0"
+  }
+}
